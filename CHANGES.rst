@@ -7,6 +7,11 @@ Changes
 `Unreleased <https://github.com/Ouranosinc/cowbird/tree/master>`_ (latest)
 ------------------------------------------------------------------------------------
 
+* Nothing yet.
+
+`2.9.0 <https://github.com/Ouranosinc/cowbird/tree/2.9.0>`_ (2026-11-30)
+------------------------------------------------------------------------------------
+
 * Update |magpie-5.5.0|_ with latest dependencies for security fixes.
 * Revert ``pymongo>=4.20.2`` with ``pymongo<5`` to let ``celery`` and ``kombu`` dictate the appropriate constraint.
 * Dependency security updates.
