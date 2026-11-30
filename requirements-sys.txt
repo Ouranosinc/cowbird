@@ -2,4 +2,4 @@
 
 packaging
 pip>=22.0
-setuptools>=84.2.1
+setuptools
