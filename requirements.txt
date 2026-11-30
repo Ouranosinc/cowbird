@@ -1,5 +1,5 @@
 -r requirements-sys.txt
-celery[mongodb]>=5.3.1,<5.4
+celery[mongodb]>=5.7.0,<5.8
 colander
 cornice>=5
 cornice_swagger>=0.7.0
@@ -9,7 +9,7 @@ gunicorn[fast]>=27.0.1
 magpie @ git+https://github.com/Ouranosinc/Magpie@5.5.0
 paste
 pastedeploy
-pymongo[srv]>=4.20.0,<5  # required to work with pinned celery
+pymongo<5  # required to work with pinned celery/kombu. Let them resolve the actually pinned version
 # FIXME: setuptools/pkg_resources deprecated dependency
 #   (https://github.com/Pylons/pyramid/issues/3731, https://github.com/pypa/setuptools/pull/5007)
 # below setuptools pin is placed here purposely instead of 'requirements-sys.txt' in order to keep it
