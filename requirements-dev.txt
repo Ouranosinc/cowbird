@@ -14,7 +14,7 @@ docformatter==1.7.7
 # Use the Python 3.14-compatible setup script until untokenize publishes a fixed release.
 # It is fixed with docformatter==1.7.8, but that version introduces false-positives instead
 untokenize @ git+https://github.com/myint/untokenize.git@46cf0233fe18097398f5692f9caf3d2e5d94eb14
-flake8>=6,<7
+flake8>=7.5.0,<8
 flynt
 isort>5.5
 mock>=5.2.0
