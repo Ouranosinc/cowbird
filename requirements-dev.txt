@@ -24,6 +24,7 @@ pycodestyle>2.6.0,<3  # plugin dependency of flake8
 pylint>=4.1.5,<5
 # FIXME: use temporary unofficial version working with pylint>3 (https://github.com/edaniszewski/pylint-quotes/pull/30)
 pylint_quotes @ git+https://github.com/marekhanus/pylint-quotes.git@0.3.0a2
+pylint-per-file-ignores
 pytest
 pytest-celery
 webtest

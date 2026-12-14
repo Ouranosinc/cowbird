@@ -28,7 +28,8 @@ limit-inference-results=100
 
 # List of plugins (as comma separated values of python module names) to load,
 # usually to register additional checkers.
-load-plugins=
+load-plugins=pylint_per_file_ignores,
+             pylint_quotes
 
 # Pickle collected data for later comparisons.
 persistent=yes
@@ -100,6 +101,9 @@ disable=C0111,missing-docstring,
 # note: following errors are managed via isort tool, ignore false positives
 #   C0411,wrong-import-order
 #   C0412,ungrouped-imports
+
+per-file-ignores =
+    tests/*:R0917,R1729,W0223,W0719
 
 # Enable the message, report, category or checker with the given id(s). You can
 # either give multiple identifier separated by comma (,) or put this option
